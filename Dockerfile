@@ -3,8 +3,10 @@ FROM php:8.3-cli
 RUN apt-get update && apt-get install -y \
     git \
     unzip \
+    zip \
     libpq-dev \
-    zip
+    nodejs \
+    npm
 
 RUN docker-php-ext-install pdo pdo_pgsql
 
@@ -15,6 +17,9 @@ WORKDIR /app
 COPY . .
 
 RUN composer install --no-dev --optimize-autoloader
+
+RUN npm install
+RUN npm run build
 
 EXPOSE 10000
 
