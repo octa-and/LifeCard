@@ -492,7 +492,7 @@
                     {{-- Espacio para imagen del producto 1 --}}
                     <div class="relative aspect-[4/5] w-full bg-white overflow-hidden">
                         <img
-                            src="{{ asset('images/pulsera en uso.png') }}"
+                            src="{{ asset('images/pulsera-en-uso.png') }}"
                             alt="LifeCard One - Pulsera de identificación"
                             class="w-full h-full object-cover object-center"
                         />
@@ -550,7 +550,7 @@
                     {{-- Espacio para imagen del producto 2 --}}
                     <div class="relative aspect-[4/5] w-full bg-white overflow-hidden">
                         <img
-                            src="{{ asset('images/producto-2.jpg') }}"
+                            src="{{ asset('images/pulsera-en-uso.png') }}"
                             alt="LifeCard Strap - Etiqueta para correa o reloj"
                             class="w-full h-full object-cover object-center"
                         />
@@ -660,7 +660,7 @@
                     {{-- Espacio para imagen del producto 4 --}}
                     <div class="relative aspect-[4/5] w-full bg-white overflow-hidden">
                         <img
-                            src="{{ asset('images/producto-4.jpg') }}"
+                            src="{{ asset('images/pulsera-en-uso.png') }}"
                             alt="LifeCard Pet - Placa de identificación para mascotas"
                             class="w-full h-full object-cover object-center"
                         />
